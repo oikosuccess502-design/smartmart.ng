@@ -9,39 +9,41 @@ import { MdVisibility } from 'react-icons/md';
 const LoginPage = () => {
   return (
     <section className="login_container">
-      <article className="login_upper_text">
+      <article className="login_header">
         <img
           src="https://www.supermart.ng/cdn/shop/files/Supermart_logo_Rectangle.svg?v=1699967444&width=500"
-          width={270}
-          alt=""
+          width="250"
+          alt="Supermart.ng"
         />
       </article>
 
-      <div className="login_holder_right_left">
+      <article className="login_header_right_left">
         <article className="login_right">
-          <div className="login_write_up_holder">
-            <h1>Shop Smart,</h1>
-            <h1>Live Better</h1>
-            <p>
-              Nigeria's trusted online supermarket for <br />
-              fresh product,groceries and household
+          <div className="login_right_content">
+            <h1>
+              Shop Smart,
               <br />
-              essentials-delivered to your <br />
-              doorstep
+              Live Better
+            </h1>
+
+            <p>
+              Nigeria’s trusted online supermarket for<br/> fresh produce, groceries
+              and household<br/> essentials - delivered to your <br/>doorstep
             </p>
-            <div className="login_icon_holder">
-              <div className="login_icon_box">
-                <TbTruck className="truck_icon" />
+
+            <div className="login_features">
+              <div className="login_feature">
+                <TbTruck />
                 <span>Delivery all across</span>
               </div>
 
-              <div className="login_icon_box">
-                <TbShieldCheck className="truck_icon" />
+              <div className="login_feature">
+                <TbShieldCheck />
                 <span>Secure & Reliable</span>
               </div>
 
-              <div className="login_icon_box">
-                <TbLeaf className="truck_icon" />
+              <div className="login_feature">
+                <TbLeaf />
                 <span>Fresh & Quality</span>
               </div>
             </div>
@@ -49,51 +51,52 @@ const LoginPage = () => {
         </article>
 
         <article className="login_left">
-          <div className="login_left_holder">
-            <div className="arrow_text">
-              <div className="arrow_text_holder">
-                <MdArrowBack />
-                <p>Back To Home </p>
-              </div>
-            </div>
+          <div className="login_form">
+            <a href="/" className="login_back">
+              <MdArrowBack />
+              <span>Back to Home</span>
+            </a>
 
-            <div className="login_heading">
-              <h2>Log In</h2>
-              <p>Welcome back! Please enter your credentials</p>
-            </div>
+            <h2>Log In</h2>
 
-            <div className="email">
-              <label>Email</label>
-              <input type="email" placeholder="Enter your email address" />
-            </div>
+            <p className="login_welcome">
+              Welcome back! Please enter your credentials
+            </p>
 
-            <div className="password">
-              <label>Password</label>
-              <div className="password_input">
-                <input type="password" placeholder="Enter a password" />
-                <MdVisibility className="visible_icon" />
-              </div>
-            </div>
-
-            <div className="forget_password">
-              <div className="remember_me">
-                <input type="checkbox" />
-                <span>Remember me</span>
+            <form>
+              <div className="login_input_group">
+                <label className='email'>Email</label>
+                <input type="email"  placeholder="Enter your email address" />
               </div>
 
-              <p>Forgot Password?</p>
-            </div>
+              <div className="login_input_group">
+                <label className='password' >Password</label>
+                <div className="login_password">
+                  <input type="password"  placeholder="Enter a password" />
+                  <MdVisibility  className='visi_icons'/>
+                </div>
+              </div>
 
-            <button className="login_button">Log in</button>
+              <div className="login_options">
+                <label>
+                  <input type="checkbox" />
+                  Remember me
+                </label>
 
-            <div className="sign_up">
-              <p>
-                New to this platform? <span>Sign Up</span>
+                <a href="/forgot-password">Forget Password?</a>
+              </div>
+
+              <button type="submit" className="login_button">
+                Log in
+              </button>
+
+              <p className="login_signup">
+                New to this platform? <a href="/signup">Sign Up</a>
               </p>
-            </div>
+            </form>
           </div>
         </article>
-      </div>
+      </article>
     </section>
   );
 };

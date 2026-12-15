@@ -1,0 +1,173 @@
+
+.otp_container {
+  width: 100%;
+  height: 100vh;
+}
+
+.otp_header {
+  width: 100%;
+  height: 10%;
+  background-color: #eaf2e9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.otp_header_right_left {
+  width: 100%;
+  height: 90%;
+  display: flex;
+}
+
+.otp_right {
+  width: 55%;
+  height: 100%;
+  background-color: yellow;
+  background-image: url(../assets/login1.png);
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+}
+
+.otp_left {
+  width: 45%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.otp_right_content {
+  width: 65%;
+  margin-left: 15%;
+}
+
+.otp_right_content h1 {
+  color: white;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 18px;
+  font-family: poppins, sans-serif;
+}
+
+.otp_right_content p {
+  color: #ffbd00;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin-bottom: 35px;
+  font-family: poppins, sans-serif;
+}
+
+.otp_features {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 35px;
+}
+
+.otp_feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  color: white;
+}
+
+.otp_feature svg {
+  color: #ffbd00;
+  font-size: 24px;
+}
+
+.otp_feature span {
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  font-family: poppins, sans-serif;
+}
+
+.otp_form {
+  width: 70%;
+  font-family: poppins, sans-serif;
+}
+
+.otp_form h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 5px;
+}
+
+.otp_welcome {
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.otp_inputs {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.otp_inputs input {
+  width: 40px;
+  height: 45px;
+  background-color: #e8e8e8;
+  border: none;
+  border-radius: 12px;
+  outline: none;
+  text-align: center;
+  font-size: 18px;
+  color: black;
+  box-sizing: border-box;
+}
+
+.otp_inputs input:focus {
+  border: 1px solid #17650e;
+}
+
+.otp_resend_time {
+  font-size: 11px;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.otp_resend_time span {
+  color: #ff9900;
+}
+
+.otp_button {
+  width: 100%;
+  height: 36px;
+  background-color: #17650e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.otp_button:hover {
+  background-color: #125309;
+}
+
+.otp_resend {
+  font-size: 11px;
+  color: #111;
+  text-align: center;
+  margin-top: 14px;
+}
+
+.otp_resend a {
+  color: #111;
+  font-weight: 700;
+  text-decoration: underline;
+}

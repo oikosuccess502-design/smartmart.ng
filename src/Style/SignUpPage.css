@@ -1,0 +1,269 @@
+.signup_container {
+  width: 100%;
+  height: 100vh;
+}
+
+.signup_header {
+  width: 100%;
+  height: 11%;
+  background-color: #eaf2e9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup_header_right_left {
+  width: 100%;
+  height: 89%;
+  display: flex;
+}
+
+.signup_right {
+  width: 55%;
+  height: 100%;
+  background-color: yellow;
+  background-image: url(../assets/login1.png);
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+}
+
+.signup_left {
+  width: 45%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup_right_content {
+  width: 65%;
+  margin-left: 15%;
+}
+
+.signup_right_content h1 {
+  color: white;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 18px;
+  font-family: poppins, sans-serif;
+}
+
+.signup_right_content p {
+  color: #ffbd00;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin-bottom: 35px;
+  font-family: poppins, sans-serif;
+}
+
+.signup_features {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 35px;
+}
+
+.signup_feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  color: white;
+}
+
+.signup_feature svg {
+  color: #ffbd00;
+  font-size: 24px;
+}
+
+.signup_feature span {
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  font-family: poppins, sans-serif;
+}
+
+.signup_form {
+  width: 70%;
+  font-family: poppins, sans-serif;
+}
+
+.signup_back {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: black;
+  font-size: 11px;
+  margin-bottom: 12px;
+  text-decoration: none;
+}
+
+.signup_back svg {
+  font-size: 16px;
+}
+
+.signup_back span {
+  text-decoration: none;
+}
+
+.signup_form h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 5px;
+}
+
+.signup_welcome {
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.signup_input_group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.signup_input_group label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 6px;
+}
+
+.signup_input_group input {
+  width: 100%;
+  height: 32px;
+  border: 1px solid #a5c9a0;
+  border-radius: 5px;
+  outline: none;
+  padding: 0 9px;
+  font-size: 10px;
+  color: #333;
+  box-sizing: border-box;
+}
+
+.signup_input_group input:focus {
+  border-color: #17650e;
+}
+
+.signup_password {
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.signup_password input {
+  padding-right: 35px;
+}
+
+.signup_visibility {
+  position: absolute;
+  right: 9px;
+  font-size: 13px;
+  color: #ffbd6a;
+  cursor: pointer;
+}
+
+.signup_button {
+  width: 100%;
+  height: 35px;
+  background-color: #17650e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.signup_button:hover {
+  background-color: #125309;
+}
+
+.signup_or {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 17px;
+}
+
+.signup_or span {
+  width: 40%;
+  height: 1px;
+  background-color: #777;
+}
+
+.signup_or p {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.signup_social {
+  width: 100%;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.signup_social p {
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.signup_social_icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+}
+
+.signup_social_item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.signup_social_circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #eeeeee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup_social_circle svg {
+  font-size: 23px;
+}
+
+.signup_social_item span {
+  font-size: 11px;
+}
+
+.signup_login {
+  font-size: 12px;
+  color: #111;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.signup_login a {
+  color: #111;
+  font-weight: 700;
+  text-decoration: underline;
+}
